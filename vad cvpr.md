@@ -22,3 +22,7 @@
 ### 3. ASP/TTP 子模块和插件能力
 - **ASP/TTP 内部组件贡献不清。
 ** 相关性加权复合掩码、高斯平滑、透明度混合、方向箭头等子模块缺少独立消融。尚不清楚哪部分分别推动 AUC、E-Acc、O-Acc，也不清楚各部分组合是否必要。
+<img width="887" height="435" alt="image" src="https://github.com/user-attachments/assets/45c3379e-4b4c-4443-a62c-ae1f283fc045" />
+
+<img width="3200" height="1444" alt="image" src="https://github.com/user-attachments/assets/86f32d8a-144a-4170-a890-0c64ebb138cf" />
+
