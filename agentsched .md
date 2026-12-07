@@ -1,3 +1,12 @@
+
+
+<img width="378" height="80" alt="image" src="https://github.com/user-attachments/assets/3ffc6f4f-9f51-4e00-b2cd-c1b48b93225a" />
+
+
+
+
+
+
 输入应包含可迁移的状态特征：
 - 队列长度、作业到达率和离开率；
 - 作业年龄和等待时间分布；
